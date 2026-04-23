@@ -1,0 +1,7 @@
+.codex
+node_modules
+dist
+.DS_Store
+.miccheck-data/
+npm-debug.log*
+
